@@ -27,7 +27,7 @@ const Acceuil = () => {
   return (
     <div className={s.container}>
       <div className={`${s.header} ${s.curvey}`}>
-        <div className=" fadeIn">
+        <div className="fadeIn">
           <h1>CarryBot</h1>
           <h2>"Le Robot de livraison intelligent , autonome et précis."</h2>
           <div>
@@ -79,21 +79,25 @@ const Acceuil = () => {
                 alt={`Image ISPM ${index + 1}`}
               />
 
-                
-                <p>
-                  L’Institut Supérieur Polytechnique de Madagascar est une
-                  grande école d’ingénieurs reconnue pour sa formation axée sur
-                  la pratique, l’innovation et la recherche. Située à Antsobolo,
-                  Antananarivo, l’ <span>ISPM</span> forme chaque année des
-                  étudiants passionnés dans divers domaines tels que
-                  l’informatique, la finance, la comptabilité, le tourisme , le
-                  génie civil ou encore l’agro-industrie. Grâce à son approche
-                  basée sur les projets et l’entrepreneuriat technologique, l’
-                  <span> ISPM </span>
-                  encourage ses étudiants à concevoir des solutions concrètes
-                  pour répondre aux besoins de la société malgache.
-                </p>
-
+              {/* <section> */}
+              {/* <h1>Institut Supérieur Polytechnique de Madagascar</h1> */}
+              <p>
+                L’Institut Supérieur Polytechnique de Madagascar est une grande
+                école d’ingénieurs reconnue pour sa formation axée sur la
+                pratique, l’innovation et la recherche. Située à Antsobolo,
+                Antananarivo, l’ <span>ISPM</span> forme chaque année des
+                étudiants passionnés dans divers domaines tels que
+                l’informatique, la finance, la comptabilité, le tourisme , le
+                génie civil ou encore l’agro-industrie. Grâce à son approche
+                basée sur les projets et l’entrepreneuriat technologique, l’
+                <span> ISPM </span>
+                encourage ses étudiants à concevoir des solutions concrètes pour
+                répondre aux besoins de la société malgache.
+                <a href="https://www.unscreen.com/" target="blank">
+                  En savoir plus
+                </a>
+              </p>
+              {/* </section> */}
             </div>
             <div className="fadeIn3">
               <p>

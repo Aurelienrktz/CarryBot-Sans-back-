@@ -53,10 +53,11 @@ const Requete = () => {
   // FONCTION TERMINER
   function handleFinish(value){
     // Mis à jour etat dans historique
-    requete.map((value) =>
-      value.id == requetteEnCours.id ? {...value,etat : "terminé"}:value
+    const nv=requete.map((value) =>
+      value.id === requetteEnCours.id ? {...value,etat : "terminé"}:value
     );
-    alert("effectué");
+    setRequete(nv);
+    alert("Requette terminé");
     // setRequetteEnCours({
     //   id:value.id,
     //   nomClient:value.nomClient,
@@ -93,12 +94,19 @@ const Requete = () => {
     requete.length > 0 && setAnimate(true);
     // Recherche de requette en attente
     const requeteEnCours = requete.find((value) => value.etat === "en attente") || null;
+
+    // if(requeteEnCours!==null){
+    //   const nv = requete.map((value) =>
+    //     value.id === requetteEnCours.id ? { ...value, etat: "en cours" } : value
+    //     );
+    //   setRequete(nv)
+    // }
     
     // Modification des states
+
     setRequetteEnCours(requeteEnCours);
     setNbrEnCours(enCours);
     setNbrEnAttente(enAttente);
-    console.log(requetteEnCours);
   }, [requete, requetteEnCours]);
 
   return (
@@ -201,7 +209,7 @@ const Requete = () => {
                 <td>Lieu {value.localisation}</td>
                 <td>{value.etat}</td>
                 <td>
-                  {value.etat == "terminé" && (
+                  {value.etat === "terminé" && (
                     <img
                       src="/image/delete.png"
                       alt="icone delete"

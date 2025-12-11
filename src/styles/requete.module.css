@@ -36,9 +36,6 @@
     color: #0D47A1;
 }
 
-
-
-
 .dashboard div:hover{
     transform: translateY(-5px);
     box-shadow: 0 0px 10px #2c9956;
@@ -162,6 +159,7 @@ table td img:hover{
     transform: scale(1.1);
 }
 
+/* RESPONSIVE */
 @media (min-width: 768px) {
     .container{
         padding: 20px 40px;

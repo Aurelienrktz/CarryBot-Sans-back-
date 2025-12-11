@@ -16,30 +16,30 @@ const Login = ({setIsAuthentificated}) => {
   async function handleLogin(e) {
     e.preventDefault();
     setError(null);
+    navigate("/", { replace: true });
 
-    try {
-      const response = await axios.post(
-        "https://itakalo-back-fp5nc.sevalla.app/api/v1/auth/login/",
-        {
-          email: email,
-          password: mdp,
-        }
-      );
+    // try {
+    //   const response = await axios.post(
+    //     "http://192.168.88.183:8000/api/token/",
+    //     {
+    //       email: email,
+    //       password: mdp,
+    //     }
+    //   );
 
-      //VERIFICATION dans console
-      console.log("Connexion reussis");
+    //   //VERIFICATION dans console
+    //   console.log("Connexion reussis");
       
-      if (response.data.token) {
-        localStorage.setItem("token", response.data.token);
-        setIsAuthentificated(true);
-        navigate("/", { replace: true });
+    //   if (response.data.token) {
+    //     localStorage.setItem("token", response.data.token);
+    //     setIsAuthentificated(true);
         
-      } else {
-        setError("Erreur de connexion : Token non reçue");
-      }
-    } catch (err) {
-      setError("Email ou Mot de passe incorrect");
-    }
+    //   } else {
+    //     setError("Erreur de connexion : Token non reçue");
+    //   }
+    // } catch (err) {
+    //   setError("Email ou Mot de passe incorrect");
+    // }
   }
 
   return (

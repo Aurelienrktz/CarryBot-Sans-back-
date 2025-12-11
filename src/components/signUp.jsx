@@ -10,8 +10,8 @@ const SignUp = () => {
   const [mdp, setMdp] = useState("");
   const [nom, setNom] = useState("");
   const [prenom, setPrenom] = useState("");
-  const [type, setType] = useState("ADMIN"); // par défaut ADMIN
   const [error, setError] = useState(null);
+  const [type, setType] = useState("ADMIN"); // par défaut ADMIN
 
   //initialisation du hook useNavigate
   const navigate = useNavigate();
